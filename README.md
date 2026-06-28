@@ -11,7 +11,7 @@
 
 **ZapZap** aims to bring the WhatsApp experience on Linux closer to that of a native application. Since Meta does not provide a public API for third-party applications, ZapZap is developed as a [Progressive Web Application](https://en.wikipedia.org/wiki/Progressive_web_app). This application includes features such as adaptive light and dark mode, fullscreen mode, personalized window decoration, shortcuts for main options, adaptive Systray icon, background process, drag and drop support, spellchecker, and customizable Systray icons.
 
-For more information and to download, visit the [Flathub page](https://flathub.org/apps/com.rtosta.zapzap).
+[Click for more information and to download](https://github.com/rafatosta/zapzap?tab=readme-ov-file).
 
 ## Contato
 
