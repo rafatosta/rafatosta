@@ -13,16 +13,9 @@
 
 ### [ZapZap - WhatsApp Desktop for Linux](https://rtosta.com/zapzap/) 
 
-<p align="left"><a href="https://flatstat.mijorus.it/app/com.rtosta.zapzap"  align="center"><img width="150" src="https://img.shields.io/endpoint?url=https://flathub-stats-backend.vercel.app/badges/com.rtosta.zapzap/shields.io.json"></a></p>
-
 **ZapZap** aims to bring the WhatsApp experience on Linux closer to that of a native application. Since Meta does not provide a public API for third-party applications, ZapZap is developed as a [Progressive Web Application](https://en.wikipedia.org/wiki/Progressive_web_app). This application includes features such as adaptive light and dark mode, fullscreen mode, personalized window decoration, shortcuts for main options, adaptive Systray icon, background process, drag and drop support, spellchecker, and customizable Systray icons.
 
 For more information and to download, visit the [Flathub page](https://flathub.org/apps/com.rtosta.zapzap).
-
-
-## Conquistas no GitHub
-
-![GitHub Profile Trophy](https://github-profile-trophy.vercel.app/?username=rafatosta)
 
 ## Contato
 
