@@ -5,10 +5,6 @@
 - **Engenharia de Computação** - Universidade Estadual de Feira de Santana (UEFS)
 - **Mestrado em Computação Aplicada** - Universidade Estadual de Feira de Santana (UEFS)
 
-## Experiência Profissional
-
-- **Professor de Ensino Básico, Técnico e Tecnológico (CMEBTT)** - Instituto Federal da Bahia (IFBA)
-
 ## Projetos Destacados
 
 ### [ZapZap - WhatsApp Desktop for Linux](https://rtosta.com/zapzap/) 
