@@ -16,7 +16,7 @@ I am a computer engineer and professor at the Federal Institute of Bahia (IFBA),
 
 ## Technical interests
 
-- **Programming:** Rust, Python, Java and C#
+- **Programming:** Rust, Python and Java
 - **Desktop development:** GTK4, Libadwaita and Qt
 - **Linux ecosystem:** GNOME, Flatpak and desktop integration
 - **Software engineering:** modular architecture, synchronization engines, API integration, automated testing and CI/CD
