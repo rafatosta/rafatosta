@@ -2,7 +2,7 @@
 
 **Computer Engineer · Professor · Open Source Developer**
 
-I am a computer engineer and professor at the Federal Institute of Bahia (IFBA), Euclides da Cunha campus, Brazil. I develop open-source software with a focus on Linux desktop applications, software architecture, usability and integration with online services.
+I am a computer engineer and professor at the Federal Institute of Bahia (IFBA), Euclides da Cunha campus, Brazil. I develop open-source software with a focus on Linux desktop applications, web development, software architecture, usability and integration with online services.
 
 [Website](https://rtosta.com) · [Email](mailto:rafa.ecomp@gmail.com)
 
@@ -17,10 +17,23 @@ I am a computer engineer and professor at the Federal Institute of Bahia (IFBA),
 ## Technical interests
 
 - **Programming:** Rust, Python and Java
+- **Web development:** HTML, CSS, JavaScript, TypeScript and web API integration
 - **Desktop development:** GTK4, Libadwaita and Qt
 - **Linux ecosystem:** GNOME, Flatpak and desktop integration
 - **Software engineering:** modular architecture, synchronization engines, API integration, automated testing and CI/CD
 - **User experience:** accessible and consistent desktop interfaces, guided by platform design conventions
+
+## Research & Academic Interests
+
+My academic background includes research in applied computing, telecommunications and bioinformatics.
+
+- **Telecommunications:** wireless communication systems and radio propagation modeling in urban and suburban environments.
+- **Bioinformatics:** computational methods for in silico epitope prediction, including the EPIBOT research project.
+- **Web automation:** web robots and computational research tools.
+
+My areas of academic activity also include software engineering, algorithms and programming, web programming and computer architecture.
+
+[Academic profile — Integra IFBA](https://integra.ifba.edu.br/p/rafael-tosta-santos)
 
 ## Teaching and education
 
