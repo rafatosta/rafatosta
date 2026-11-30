@@ -1,24 +1,40 @@
-<h1 align="left">Hi, I'm Rafael Tosta</h1>
+# Rafael Tosta
 
-## Formação Acadêmica
+**Computer Engineer · Professor · Open Source Developer**
 
-- **Engenharia de Computação** - Universidade Estadual de Feira de Santana (UEFS)
-- **Mestrado em Computação Aplicada** - Universidade Estadual de Feira de Santana (UEFS)
+I am a computer engineer and professor at the Federal Institute of Bahia (IFBA), Euclides da Cunha campus, Brazil. I develop open-source software with a focus on Linux desktop applications, software architecture, usability and integration with online services.
 
-## Projetos Destacados
+[Website](https://rtosta.com) · [Email](mailto:rafa.ecomp@gmail.com)
 
-### [ZapZap - WhatsApp Desktop for Linux](https://rtosta.com/zapzap/) 
+## Featured projects
 
-**ZapZap** aims to bring the WhatsApp experience on Linux closer to that of a native application. Since Meta does not provide a public API for third-party applications, ZapZap is developed as a [Progressive Web Application](https://en.wikipedia.org/wiki/Progressive_web_app). This application includes features such as adaptive light and dark mode, fullscreen mode, personalized window decoration, shortcuts for main options, adaptive Systray icon, background process, drag and drop support, spellchecker, and customizable Systray icons.
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| **ZapZap** | An unofficial WhatsApp desktop client for Linux, bringing web messaging closer to a native desktop experience. | [GitHub](https://github.com/rafatosta/zapzap) · [Website](https://rtosta.com/zapzap/) · [Flathub](https://flathub.org/apps/com.rtosta.zapzap) |
+| **DriveSync** | A Linux desktop cloud synchronization client built with Rust, GTK4 and Libadwaita. Currently focused on Google Drive, with a multi-provider architecture in development. | [GitHub](https://github.com/rafatosta/drivesync) |
+| **GTasks** | A Linux desktop application for managing Google Tasks, designed to integrate with the GNOME desktop. | [GitHub](https://github.com/rafatosta/gtasks) · [Flathub](https://flathub.org/apps/io.github.rafatosta.gtasks) |
 
-[Click for more information and to download](https://github.com/rafatosta/zapzap?tab=readme-ov-file).
+## Technical interests
 
-## Contato
+- **Programming:** Rust, Python, Java and C#
+- **Desktop development:** GTK4, Libadwaita and Qt
+- **Linux ecosystem:** GNOME, Flatpak and desktop integration
+- **Software engineering:** modular architecture, synchronization engines, API integration, automated testing and CI/CD
+- **User experience:** accessible and consistent desktop interfaces, guided by platform design conventions
 
-Você pode entrar em contato comigo através dos seguintes canais:
+## Teaching and education
 
-- **Email:** rafa.ecomp@gmail.com
-- **Site:** [rtosta.com](https://rtosta.com)
-- **GitHub:** [rafatosta](https://github.com/rafatosta)
+As a professor at IFBA, I teach computing subjects including programming, object-oriented programming, operating systems and computer architecture. My teaching interests include practical software development and problem-based learning (PBL).
 
-Fique à vontade para explorar meus repositórios e contribuições para projetos de código aberto!
+### Academic background
+
+- **M.Sc. in Applied Computing** — Universidade Estadual de Feira de Santana (UEFS)
+- **Degree in Computer Engineering** — Universidade Estadual de Feira de Santana (UEFS)
+
+## Open source and collaboration
+
+I believe in building useful, transparent and maintainable software. Contributions, bug reports, translations and discussions are welcome in my project repositories.
+
+---
+
+Based in Bahia, Brazil · [rtosta.com](https://rtosta.com)
